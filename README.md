@@ -318,6 +318,7 @@ Passionate about:
 
 * Operating Systems
 * Machine Learning
+* System Understanding
 * Systems Programming
 * Distributed Systems
 * Software Engineering
